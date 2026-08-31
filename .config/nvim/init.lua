@@ -10,3 +10,4 @@ require("jensenr30/lazy");
 require("jensenr30/lsp")
 require("jensenr30/navigation")
 require("jensenr30/tweaks")
+require("jensenr30/find-and-replace")
