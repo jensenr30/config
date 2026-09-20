@@ -144,6 +144,7 @@ alias bm="bear -- make" # generates compile_commands.json for clangd
 alias vg='valgrind --leak-check=full --show-leak-kinds=all --track-origins=yes --log-file=valgrind-out.txt'
 alias mf='make && flash'
 alias t='time make test'
+alias ts='time make && time ./scripts/test_single.sh'
 alias cleat='clear && t'
 alias mnt='makenew test'
 alias mb='make benchmark'
