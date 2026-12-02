@@ -38,20 +38,6 @@ fi
 
 
 #===============================================================================
-# home-manager & nix packages
-#===============================================================================
-# home manager will import a .nix file specific to this machine
-ln -f -s "$HOME/.config/home-manager/by-hostname/$HOSTNAME.nix" "$HOME/.config/home-manager/hostname.nix"
-
-# I do not plan on "having Home Manager manage your shell configuration then you must source"
-hm_source_file="$HOME/.nix-profile/etc/profile.d/hm-session-vars.sh"
-if [ -f "$hm_source_file" ]; then
-    . "$hm_source_file"
-fi
-# now run `home-manager switch` to make nix pkgs available to current user
-
-
-#===============================================================================
 # path
 #===============================================================================
 export PATH="$PATH:$HOME/.local/bin"
@@ -87,14 +73,6 @@ fi
 #===============================================================================
 export PATH="$PATH:/usr/lib/emscripten"
 export VCPKG_ROOT="$HOME/.local/share/vcpkg"
-
-
-#===============================================================================
-# Theme
-#===============================================================================
-# this breaks dolphin's theme on KDE plasma, but at one point it made dolphine
-# use the correct theme on i3
-export QT_QPA_PLATFORMTHEME=qt6ct
 
 
 #===============================================================================

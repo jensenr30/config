@@ -209,7 +209,7 @@ alias sha='shasum'
 ################################################################################
 #                               networking                                     #
 ################################################################################
-alias nas="ssh ryan@server"
+alias nas="ssh jensen@server"
 alias tvs='ssh ubuntu@tileventure.crabdance.com'
 
 
