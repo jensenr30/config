@@ -104,3 +104,5 @@ if [ -f "$atuin_source" ]; then
 fi
 
 export XDG_CONFIG_HOME="$HOME/.config"
+
+. "$HOME/.atuin/bin/env"
