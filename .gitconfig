@@ -12,7 +12,6 @@
 	ff = only
 [init]
     defaultBranch = main
-	templateDir = /home/ryan/.git-template
 [rerere]
     enabled = true
 [interactive]
