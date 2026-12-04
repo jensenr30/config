@@ -2,10 +2,25 @@
 source install-helper.sh
 
 $i i3-wm
+
+$i xorg
+
 $i polybar
+$i dmenu
 $i arandr # GUI tool for monitor config using xrandr
 # $i picom # compositor
 $i feh
+$i nm-connection-editor
+
+# notification server
+$i libnotify dunst
+# necessary for X pop up calendar
+$i yad xdotool
+# authorization agent & GUI
+$i polkit lxqt-policykit
+
+$i unclutter
+
 
 $i xorg-xinit
 # overwrite ~/.xinitrc with defaults
