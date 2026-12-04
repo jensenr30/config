@@ -30,7 +30,7 @@ $i ark p7zip unrar
 $i gparted
 
 # media
-$i vlc mplayer
+$i vlc mplayer vlc-plugins-all
 $y sumatrapdf
 
 # media creation

@@ -35,6 +35,7 @@ text/markdown=firefox.desktop;code.desktop;
 image/x-xcf=gimp.desktop;krita_xcf.desktop;
 image/avif=org.nomacs.ImageLounge.desktop;firefox.desktop;
 image/qoi=org.nomacs.ImageLounge.desktop;
+video/quicktime=vlc.desktop;
 
 [Default Applications]
 application/pdf=firefox.desktop
@@ -69,3 +70,4 @@ application/vnd.tcpdump.pcap=jensen-editor_in_new_terminal.desktop
 application/octet-stream=jensen-editor_in_new_terminal.desktop
 text/markdown=code.desktop
 image/avif=firefox.desktop
+video/quicktime=vlc.desktop
