@@ -41,6 +41,7 @@ $i                      \
     git-delta           \
     grc                 \
     less                \
+    man                 \
     ripgrep             \
     screen              \
     strace              \

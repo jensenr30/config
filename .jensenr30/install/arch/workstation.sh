@@ -68,6 +68,7 @@ $i radeontop # gpu usage monitor
 $i sdl2 sdl2_gfx sdl2_image sdl2_mixer sdl2_net sdl2_ttf
 $y sdl2-manpage-git
 $i lib32-mesa # amd 32-bit libraries
+$i glm
 
 # cross compiling
 $i mingw-w64-gcc

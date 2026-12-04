@@ -1,6 +1,8 @@
 #!/usr/bin/bash
 source install-helper.sh
 
+set -e
+
 # printing
 $i cups cups-pdf # printing system
 $sys enable cups.service
