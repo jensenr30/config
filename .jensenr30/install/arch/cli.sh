@@ -40,6 +40,7 @@ $i                      \
     git                 \
     git-delta           \
     grc                 \
+    less                \
     ripgrep             \
     screen              \
     strace              \
@@ -71,7 +72,7 @@ sudo timedatectl set-ntp true
 timedatectl # print info
 
 # file systems
-$i dosfstools mtools ntfs-3g exfat-utils
+$i dosfstools mtools ntfs-3g
 
 
 ################################################################################
