@@ -5,9 +5,8 @@ mkdir -p ~/repos
 cdrepos="cd $HOME/repos"
 $cdrepos
 
-gc='git clone'
-
 base='git@github.com:jensenr30'
+homebase='git@server:/home/git/repos/'
 
 function gc() {
     if test -d "$2"; then
@@ -30,11 +29,6 @@ $cdrepos
 gc $base/fractile.git fractile
 
 $cdrepos
-gc $base/Gittyup.git gittyup
-cd gittyup
-git fetch up || git remote add up https://github.com/Murmele/Gittyup.git
-
-$cdrepos
 gc $base/GravityChaos.git gravity-chaos
 
 $cdrepos
@@ -44,21 +38,7 @@ $cdrepos
 gc $base/microcontrollers.git microcontrollers
 
 $cdrepos
-gc $base/TAoE3Solutions.git TAoE3Solutions
-
-#$cdrepos
-#gc $base/TileVenture.git tile-venture
-#cd tile-venture
-#git fetch up || git remote add up https://github.com/JPisaBrony/TileVenture.git
-
-$cdrepos
-gc git@github.com:jensenr30/cli-visualizer-sdl.git cli-visualizer-sdl
-
-$cdrepos
-gc "$HOME" test-repo
-gc "$HOME" test-remote
-cd test-repo
-git remote remove origin
-git remote add origin ../test-remote
+gc $homebase/triangulite.git triangulite
+cd triangulite && gsui
 
 echo repos.sh done.

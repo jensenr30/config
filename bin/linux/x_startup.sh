@@ -30,7 +30,7 @@ xset s off
 printf "Starting up apps\n"
 
 # desktop background
-feh --bg-fill "$HOME/.jensenr30/$HOSTNAME/desktop/layout-art-activate-linux.png"
+feh --bg-max "$HOME/.jensenr30/$HOSTNAME/desktop/A Masque for the Four Seasons.jpg"
 polybar-launch-on-all-monitors
 # compositor
 #picom -b --config $HOME/.jensenr30/cfg/picom.conf &

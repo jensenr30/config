@@ -19,3 +19,5 @@ bindkey -v
 source ~/.alias.sh
 
 eval "$(atuin init zsh)"
+
+. "$HOME/.atuin/bin/env"
