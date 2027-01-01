@@ -1,0 +1,14 @@
+#!/usr/bin/bash
+
+source install-helper.sh
+
+$i  \
+    git \
+    vim neovim \
+    make bear cmake\
+    gcc clang mingw64-gcc mingw32-gcc \
+    uv \
+    sdl2-compat sdl2-compat-devel \
+    glm-devel \
+    vulkan-headers vulkan-loader-devel vulkan-validation-layers-devel vulkan-tools \
+    gamemode

@@ -69,3 +69,4 @@ application/vnd.tcpdump.pcap=jensen-editor_in_new_terminal.desktop
 application/octet-stream=jensen-editor_in_new_terminal.desktop
 text/markdown=code.desktop
 image/avif=firefox.desktop
+audio/vnd.wave=vlc.desktop
