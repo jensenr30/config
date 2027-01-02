@@ -7,8 +7,10 @@ $i  \
     vim neovim \
     make bear cmake\
     gcc clang mingw64-gcc mingw32-gcc \
+    rust cargo \
     uv \
     sdl2-compat sdl2-compat-devel \
     glm-devel \
+    libshaderc libshaderc-devel \
     vulkan-headers vulkan-loader-devel vulkan-validation-layers-devel vulkan-tools \
     gamemode
